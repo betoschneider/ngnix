@@ -1,4 +1,4 @@
-# README – Configuração do Nginx com Proxy Reverso e SSL (Certbot)
+# Configuração do Nginx com Proxy Reverso e SSL (Certbot)
 
 Este guia descreve, passo a passo, como configurar o **Nginx** utilizando o padrão `sites-available` / `sites-enabled`, testar e reiniciar o serviço, remover configurações e instalar o **Certbot** para HTTPS com Let's Encrypt.
 
